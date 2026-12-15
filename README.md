@@ -1,2 +1,2 @@
 # HohoMail-Server
-HohoMail Server for Windows and Ubuntu
+HohoMail Server for Ubuntu
